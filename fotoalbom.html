@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Фотоальбом — TEAM PB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:#f4f2ed;color:#0d0d0d;font-family:'Inter',sans-serif;overflow-x:hidden}
+    nav{position:fixed;top:0;left:0;right:0;z-index:10;height:60px;background:rgba(13,13,13,.92);backdrop-filter:blur(12px);display:flex;align-items:center;justify-content:space-between;padding:0 48px;border-bottom:1px solid rgba(244,242,237,.1)}
+    .logo{border:1.5px solid rgba(244,242,237,.55);padding:3px 11px 2px;display:flex;flex-direction:column;align-items:center;line-height:1;color:#f4f2ed;text-decoration:none}.logo small{font-size:8px;letter-spacing:5px}.logo strong{font-family:'Playfair Display',serif;font-size:22px;line-height:1}
+    nav ul{display:flex;gap:24px;list-style:none;align-items:center}nav a{font-family:'Unbounded',sans-serif;font-size:8px;font-weight:700;letter-spacing:1.5px;color:rgba(244,242,237,.5);text-decoration:none;transition:color .2s}nav a:hover,nav a.active{color:#f4f2ed}nav a.active{border-bottom:1.5px solid rgba(244,242,237,.65);padding-bottom:3px}.nav-cta{background:#f4f2ed;color:#0d0d0d!important;padding:9px 18px;border:1.5px solid #f4f2ed}.nav-cta:hover{background:transparent;color:#f4f2ed!important}
+    .hero{min-height:420px;padding:150px 60px 70px;position:relative;display:flex;align-items:flex-end;justify-content:center;text-align:center;overflow:hidden;background:#0d0d0d;color:#f4f2ed}.hero::before{content:'';position:absolute;inset:0;background:url('pb-wallpaper.png') center/cover;filter:invert(1);opacity:.24}.hero>*{position:relative;z-index:1}.eyebrow{font-size:10px;letter-spacing:6px;color:rgba(244,242,237,.5);margin-bottom:14px}.hero h1{font-family:'Unbounded',sans-serif;font-size:clamp(38px,7vw,88px);font-weight:900;line-height:1}
+    .intro{padding:64px 60px 30px;text-align:center}.intro p{max-width:640px;margin:0 auto;color:rgba(13,13,13,.58);font-size:15px;line-height:1.7}
+    .gallery{padding:30px 60px 90px;display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.gallery figure{position:relative;min-height:300px;overflow:hidden;background:#0d0d0d}.gallery figure.tall{grid-row:span 2;min-height:603px}.gallery img{width:100%;height:100%;object-fit:cover;display:block;filter:none;opacity:.92;transition:transform .45s,opacity .45s}.gallery figure:hover img{transform:scale(1.04);opacity:1}.gallery figcaption{position:absolute;left:18px;bottom:16px;color:#f4f2ed;font-family:'Unbounded',sans-serif;font-size:9px;letter-spacing:1.5px;text-shadow:0 1px 10px #000}
+    .cta{background:#0d0d0d;color:#f4f2ed;padding:64px 60px;text-align:center}.cta h2{font-family:'Unbounded',sans-serif;font-size:clamp(24px,4vw,44px);line-height:1.1;margin-bottom:24px}.cta p{font-size:14px;color:rgba(244,242,237,.55);margin-bottom:28px}.cta a{display:inline-block;background:#f4f2ed;color:#0d0d0d;padding:15px 28px;text-decoration:none;font-family:'Unbounded',sans-serif;font-size:10px;font-weight:700;letter-spacing:2px;border:2px solid #f4f2ed}.cta a:hover{background:transparent;color:#f4f2ed}
+    footer{background:#0d0d0d;border-top:1px solid rgba(244,242,237,.1);padding:34px 56px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:rgba(244,242,237,.3);font-size:11px;letter-spacing:1px}
+    @media (max-width:900px){nav{padding:0 20px}nav ul{gap:12px}.nav-optional{display:none}.gallery{padding:20px;grid-template-columns:1fr 1fr}.gallery figure.tall{min-height:400px}.hero,.intro,.cta{padding-left:20px;padding-right:20px}}
+    @media (max-width:560px){nav ul{display:none}.gallery{grid-template-columns:1fr}.gallery figure,.gallery figure.tall{min-height:300px;grid-row:auto}}
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="logo" href="TEAM PB.html"><small>TEAM</small><strong>PB</strong></a>
+    <ul>
+      <li><a href="TEAM PB.html#about">О НАС</a></li><li><a href="programs.html">ТРЕНИРОВКИ</a></li><li><a href="TEAM PB.html#schedule">РАСПИСАНИЕ</a></li><li><a href="team.html">КОМАНДА</a></li><li><a class="active" href="fotoalbom.html">ФОТОАЛЬБОМ</a></li><li><a href="contact.html">КОНТАКТЫ</a></li>
+    </ul>
+    <a class="nav-cta" href="contact.html?source=album">ЗАПИСАТЬСЯ</a>
+  </nav>
+  <header class="hero"><div><p class="eyebrow">TEAM PB · ДВИЖЕНИЕ · РЕЗУЛЬТАТ</p><h1>ФОТОАЛЬБОМ</h1></div></header>
+  <section class="intro"><p>Тренировки, команда и моменты, из которых складывается личный результат. Листайте альбом и присоединяйтесь к TEAM PB.</p></section>
+  <main class="gallery">
+    <figure class="tall"><img src="res-chicago.jpg" alt="Марафон и личный рекорд"><figcaption>PERSONAL BEST</figcaption></figure>
+    <figure><img src="shirt.png" alt="Фирменная форма TEAM PB"><figcaption>ФИРМЕННЫЙ СТИЛЬ</figcaption></figure>
+    <figure><img src="res-kids.jpg" alt="Детская команда TEAM PB"><figcaption>КОМАНДА PB</figcaption></figure>
+    <figure><img src="res-russia.jpg" alt="Соревнования по лёгкой атлетике"><figcaption>СТАРТ</figcaption></figure>
+    <figure><img src="res-spartakiada.jpg" alt="Спартакиада молодёжи"><figcaption>ДИСЦИПЛИНА</figcaption></figure>
+    <figure><img src="res-majors.jpg" alt="World Marathon Majors"><figcaption>MAJORS</figcaption></figure>
+    <figure><img src="res-medal.jpg" alt="Медаль финишёра"><figcaption>ФИНИШ</figcaption></figure>
+  </main>
+  <section class="cta"><h2>ПЕРВАЯ ТРЕНИРОВКА<br>БЕСПЛАТНО</h2><p>Познакомьтесь с залом и тренером без обязательств.</p><a href="contact.html?source=album-free-trial">ЗАПИСАТЬСЯ →</a></section>
+  <footer><a class="logo" href="TEAM PB.html"><small>TEAM</small><strong>PB</strong></a><span>© 2026 TEAM PB · PERSONAL BEST</span><span>INSTAGRAM · TELEGRAM · VK</span></footer>
+</body>
+</html>
